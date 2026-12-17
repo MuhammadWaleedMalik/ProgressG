@@ -5,15 +5,15 @@ import { store } from "./store/store.ts";
 import Sidebar from "./components/Sidebar.tsx";
 import Header from "./components/Header.tsx";
 import Breadcrumb from "./components/Breadcrumb.tsx";
-import Dashboard from "./pages/Dashboard.tsx";
-import General from "./pages/info/General.tsx";
-import AddressData from "./pages/info/AddressData.tsx";
-import Configurations from "./pages/info/Configurations.tsx";
-import ResultsList from "./pages/results/ResultsList.tsx";
-import ResultsOverview from "./pages/results/ResultsOverview.tsx";
-import Enrollment from "./pages/Enrollment/Enrollment.tsx";
+import Dashboard from "./views/Dashboard.tsx";
+import General from "./views/info/General.tsx";
+import AddressData from "./views/info/AddressData.tsx";
+import Configurations from "./views/info/Configurations.tsx";
+import ResultsList from "./views/results/ResultsList.tsx";
+import ResultsOverview from "./views/results/ResultsOverview.tsx";
+import Enrollment from "./views/Enrollment/Enrollment.tsx";
 import Footer from "./components/Footer.tsx";
-import Login from "./pages/Login/Login.tsx";
+import Login from "./views/Login/Login.tsx";
 import ErrorBoundary from "./components/ErrorBoundary.tsx";
 
 function App() {

@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Next.js local build and site configuration
+/.next/
+/next-env.d.ts
+/.env.local
